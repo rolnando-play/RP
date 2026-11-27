@@ -190,6 +190,8 @@ motorola athene_f
 e165d25a0e975510
 Google frankel
 7e0836f9222b4e9b
+KTC jagalchi
+1b90ecd2cc8e5da0
 
 +di
 askey sti6140d360
