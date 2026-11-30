@@ -5754,7 +5754,7 @@ ba4be0277a123b20
 Allwinner android_tv_box
 1c056735a7fd0231
 SkyworthDigital YYC
-ccd17727bf004a42
+5acb3f6f93fc64f6
 samsung e2s
 e4ad531adf157b44
 +5
