@@ -23932,6 +23932,8 @@ Amazon sheldonp
 760bdf13f26b5046
 Google titan-p1
 d994d5b9d03812f9
+Xiaomi twilight
+8045b7e302986757
 
 palin6
 Xiaomi obsidian
